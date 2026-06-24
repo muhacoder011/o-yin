@@ -1,0 +1,39 @@
+{
+  "name": "game-ai-analyzer",
+  "version": "1.0.0",
+  "description": "Kompyuteringizga mos eng yaxshi o'yinlarni aniqlaydi va optimal sozlamalarni beradi",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s .",
+    "dev": "npx serve -s .",
+    "build": "echo 'PWA Build Complete'",
+    "deploy:netlify": "netlify deploy --prod",
+    "deploy:vercel": "vercel --prod",
+    "deploy:firebase": "firebase deploy",
+    "deploy:github": "git push origin main"
+  },
+  "keywords": [
+    "game",
+    "analyzer",
+    "performance",
+    "recommendation",
+    "gpu",
+    "cpu",
+    "optimization",
+    "uzbek",
+    "pwa"
+  ],
+  "author": "GAME-AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "serve": "^14.2.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/game-ai-analyzer.git"
+  },
+  "homepage": "https://game-ai-analyzer.vercel.app",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
